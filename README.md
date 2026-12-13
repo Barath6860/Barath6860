@@ -96,6 +96,10 @@
 
 **Fault-tolerant webhook orchestration with transactional idempotency**
 
+- **Concurrency-safe dispatch** uses PostgreSQL leases to reclaim interrupted deliveries.
+- **Destination-scoped fault containment** uses circuit breakers and jittered exponential backoff.
+- **Multivariate anomaly detection** uses Isolation Forest to flag latency degradation even on HTTP 200 responses.
+
 ![EventGuard workflow showing authenticated ingress, durable queuing, lease-based dispatch, idempotent commits, fault recovery, and anomaly scoring.](./assets/eventguard-workflow.gif)
 
 `FastAPI` · `PostgreSQL` · `React` · `scikit-learn` · `Docker` &nbsp; | &nbsp; [Source and architecture ↗](https://github.com/Barath6860/EventGuard)
