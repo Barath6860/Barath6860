@@ -100,7 +100,7 @@
 - **Destination-scoped fault containment** uses circuit breakers and jittered exponential backoff.
 - **Multivariate anomaly detection** uses Isolation Forest to flag latency degradation even on HTTP 200 responses.
 
-<p><img src="https://raw.githubusercontent.com/Barath6860/Barath6860/41bdfe21f69499179977a6647ec09c94019e4e95/assets/eventguard-workflow.gif" width="680" alt="Animated EventGuard workflow showing authenticated ingress, durable queuing, lease-based dispatch, idempotent commits, fault recovery, and anomaly scoring."></p>
+<p><img src="https://raw.githubusercontent.com/Barath6860/Barath6860/41bdfe21f69499179977a6647ec09c94019e4e95/assets/eventguard-workflow.gif" width="100%" alt="Animated EventGuard workflow showing authenticated ingress, durable queuing, lease-based dispatch, idempotent commits, fault recovery, and anomaly scoring."></p>
 
 `FastAPI` · `PostgreSQL` · `React` · `scikit-learn` · `Docker` &nbsp; | &nbsp; [Source and architecture ↗](https://github.com/Barath6860/EventGuard) · [Open animation ↗](https://raw.githubusercontent.com/Barath6860/Barath6860/41bdfe21f69499179977a6647ec09c94019e4e95/assets/eventguard-workflow.gif)
 
