@@ -92,27 +92,26 @@
 <tr>
 <td colspan="3" valign="top">
 
-### 🧠 TrustScan
-**A Bias-Aware AI Framework for ASD Neuroimaging and Confidence-Calibrated Abstention**
+### 🛡️ EventGuard
+**A Transactional Webhook Orchestration Framework for Fault Containment, Idempotent Recovery, and Multivariate Anomaly Detection**
 
 **Abstract**
 
-TrustScan integrates AI-driven ASD classification with neuroimaging quality assessment.
-Confidence calibration and distribution-shift analysis evaluate prediction reliability.
-A three-tier abstention mechanism categorizes outputs as **Trusted**, **Reviewed**, or **Withheld**.
-A deferral-gap audit examines differential abstention across ASD and control cohorts.
+EventGuard decouples authenticated webhook ingestion from asynchronous dispatch through a PostgreSQL-backed event queue. Workers claim delivery leases, enforce destination-specific failure policies, and persist retry eligibility across process restarts. The downstream receiver commits an idempotency receipt, the business operation, and its confirmation atomically, so a redelivery after an ambiguous acknowledgement cannot create a duplicate order. Isolation Forest scores operational telemetry independently and surfaces anomalous behavior in an authenticated React dashboard.
 
 **Key Features**
 
-1. **Neuroimaging Quality Control** — Motion and signal-integrity assessment.
-2. **Confidence-Calibrated Prediction** — Reliability-aware ASD classification.
-3. **Adaptive Abstention** — Three-tier uncertainty management.
-4. **Bias-Aware Evaluation** — Group-wise deferral-gap analysis.
+1. **Cryptographic ingress authentication.** HMAC-SHA256 validates timestamped request bytes before persistence. Source-scoped deduplication and canonical payload fingerprints distinguish retransmissions from conflicting submissions.
+2. **Concurrency-safe dispatch and lease recovery.** PostgreSQL row locks with `FOR UPDATE SKIP LOCKED` coordinate worker claims. Expiring ownership tokens allow abandoned attempts to be recovered and prevent stale workers from overwriting newer results.
+3. **Bounded retries and destination-level fault containment.** Jittered exponential backoff and `Retry-After` scheduling govern redelivery. A persistent circuit breaker suppresses dispatch during outages and permits a single half-open recovery probe.
+4. **Transactional receiver idempotency.** A stable delivery key and database uniqueness constraints preserve a single business effect when a receiver commits an order but its acknowledgement is delayed or lost.
+5. **Unsupervised anomaly detection and operational observability.** Isolation Forest scores telemetry windows to flag unusual behavior, including latency degradation during successful HTTP responses. Delivery histories, circuit transitions, and anomaly alerts are visible in the dashboard.
 
-`Python` `Streamlit` `scikit-learn`
+`Python` `FastAPI` `PostgreSQL` `React` `scikit-learn` `Docker`
+
+[EventGuard source and architecture](https://github.com/Barath6860/EventGuard)
 
 <img src="https://img.shields.io/badge/Featured-Project-0891b2?style=flat-square"/>
-<img src="https://img.shields.io/badge/Hackathon-Project-f59e0b?style=flat-square"/>
 
 </td>
 </tr>
