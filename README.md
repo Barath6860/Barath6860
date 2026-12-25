@@ -119,7 +119,7 @@ A web app to translate documents in many formats while hiding private data autom
 - 📚 Custom glossaries
 - 🔄 Translation workflow management
 
-`Python` `Flask` `Web App`
+`Python` `Flask` `Web App` &nbsp; | &nbsp; [Source code ↗](https://github.com/Barath6860/DocTranslator) · [Live Demo ↗](https://doctranslator-production-3636f4b9.up.railway.app/)
 
 <img src="https://img.shields.io/badge/Built%20during-Internship-2563eb?style=flat-square"/>
 
