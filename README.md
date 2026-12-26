@@ -4,7 +4,7 @@
 </p>
 
 <!-- ===== Profile introduction ===== -->
-<h1 align="center"><samp>Barath Raj S P</samp></h1>
+<h1 align="center"><strong>BARATH RAJ S P</strong></h1>
 <p align="center">
   <strong><samp>COMPUTER SCIENCE ENGINEERING STUDENT</samp></strong>
 </p>
@@ -165,15 +165,11 @@ Forecasts future spare-parts demand from past data using a **SARIMA** time-serie
 
 <p align="center">
   <a href="https://www.linkedin.com/in/barathraj-sp-b629b4331"><img src="https://raw.githubusercontent.com/Barath6860/Barath6860/6c15f6146601b1754f3fffa9bb17c5aaa9f2277b/connect-linkedin-signal.svg" width="48%" alt="LinkedIn — professional network"/></a>
-  <a href="https://github.com/Barath6860"><img src="https://raw.githubusercontent.com/Barath6860/Barath6860/6c15f6146601b1754f3fffa9bb17c5aaa9f2277b/connect-github-signal.svg" width="48%" alt="GitHub — explore my repositories"/></a>
+  <a href="https://leetcode.com/u/Barathhh06/"><img src="https://raw.githubusercontent.com/Barath6860/Barath6860/0757439a9e0b81f0876e888c106aa32960fbaea1/connect-leetcode-signal.svg" width="48%" alt="LeetCode — problem solving and DSA"/></a>
 </p>
 <p align="center">
   <a href="mailto:spbarathraj@gmail.com"><img src="https://raw.githubusercontent.com/Barath6860/Barath6860/6c15f6146601b1754f3fffa9bb17c5aaa9f2277b/connect-email-signal.svg" width="48%" alt="Email — send me a message"/></a>
   <a href="https://barath-portfolio-alpha.vercel.app/"><img src="https://raw.githubusercontent.com/Barath6860/Barath6860/6c15f6146601b1754f3fffa9bb17c5aaa9f2277b/connect-portfolio-signal.svg" width="48%" alt="Portfolio — discover my work"/></a>
-</p>
-
-<p align="center">
-  <a href="https://leetcode.com/u/Barathhh06/"><img src="https://raw.githubusercontent.com/Barath6860/Barath6860/0757439a9e0b81f0876e888c106aa32960fbaea1/connect-leetcode-signal.svg" width="48%" alt="LeetCode — problem solving and DSA"/></a>
 </p>
 
 <p align="center">
