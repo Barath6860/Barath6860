@@ -169,6 +169,10 @@ Forecasts future spare-parts demand from past data using a **SARIMA** time-serie
 </p>
 
 <p align="center">
+  <a href="https://leetcode.com/u/Barathhh06/"><img src="https://raw.githubusercontent.com/Barath6860/Barath6860/0757439a9e0b81f0876e888c106aa32960fbaea1/connect-leetcode-signal.svg" width="48%" alt="LeetCode — problem solving and DSA"/></a>
+</p>
+
+<p align="center">
   <i>"Learn consistently. Build fearlessly. Improve every day."</i>
 </p>
 
