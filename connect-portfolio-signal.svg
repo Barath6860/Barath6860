@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="120" viewBox="0 0 580 120" role="img" aria-label="Portfolio — Discover my work">
+<style>text{font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif} .mono{font-family:ui-monospace,monospace;letter-spacing:1.1px} @media(prefers-reduced-motion:reduce){.motion{display:none}}</style>
+<defs><linearGradient id="ground" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#090f19"/><stop offset="1" stop-color="#111e2b"/></linearGradient><linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#152737"/><stop offset="1" stop-color="#101925"/></linearGradient><linearGradient id="aqua" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#7ce6ff"/><stop offset="1" stop-color="#4389ff"/></linearGradient><pattern id="grid" width="25" height="25" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".8" fill="#b9dfff" opacity=".12"/></pattern><linearGradient id="scan"><stop stop-color="#66cfff" stop-opacity="0"/><stop offset=".5" stop-color="#66cfff" stop-opacity=".12"/><stop offset="1" stop-color="#66cfff" stop-opacity="0"/></linearGradient></defs>
+<rect x="1" y="1" width="578" height="118" rx="20" fill="url(#ground)" stroke="#294055" />
+<rect x="4" y="4" width="572" height="112" rx="17" fill="url(#grid)" stroke="none" />
+<path d="M20 90 V27 H44 M20 90H44" stroke="#71e1d4" opacity=".35" fill="none" stroke-width="1.5"/>
+<circle cx="91" cy="60" r="40" fill="#112333" stroke="#71e1d4" stroke-opacity=".35"/>
+<circle class="motion" cx="91" cy="60" r="40" fill="none" stroke="#71e1d4" stroke-width="2" stroke-dasharray="24 227"><animate attributeName="stroke-dashoffset" from="0" to="-251" dur="7s" repeatCount="indefinite"/></circle>
+<g color="#71e1d4"><circle cx="91" cy="60" r="25" stroke="currentColor" stroke-width="2.5" fill="none"/><ellipse cx="91" cy="60" rx="10" ry="25" stroke="currentColor" stroke-width="2" fill="none"/><path d="M67 60h48 M72 47h38 M72 73h38" stroke="currentColor" stroke-width="2" fill="none"/></g>
+<text x="150" y="54" font-size="28" fill="#ecf6ff" font-weight="750" text-anchor="start" >Portfolio</text>
+<text x="150" y="81" font-size="17" fill="#a9c0d2" font-weight="450" text-anchor="start" >Discover my work</text>
+<path d="M430 60h64" stroke="#71e1d4" opacity=".25" stroke-dasharray="2 6"/><circle class="motion" cx="430" cy="60" r="3" fill="#71e1d4"><animate attributeName="cx" values="430;493;430" dur="4s" repeatCount="indefinite"/></circle><circle cx="526" cy="60" r="22" fill="#152a3c" stroke="#71e1d4" stroke-opacity=".6"/><path d="M518 60h16m-7-7 7 7-7 7" stroke="#71e1d4" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
