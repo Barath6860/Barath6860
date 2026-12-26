@@ -4,10 +4,9 @@
 </p>
 
 <!-- ===== Profile introduction ===== -->
-<h1 align="center">Barath Raj S P</h1>
-<p align="center"><strong>Computer Science Engineering Student</strong></p>
-<p align="center"><i>“Build with curiosity. Engineer for impact.”</i></p>
-<p align="center">Software Development · AI &amp; Data Science · DSA</p>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Barath6860/Barath6860/7d703cae5b5081a52289f240b32105e28a0af689/profile-typography.svg" width="100%" alt="Barath Raj S P — Computer Science Engineering Student. Build with curiosity. Engineer for impact. Software Development · AI &amp; Data Science · DSA"/>
+</p>
 <p align="center"><a href="https://barath-portfolio-alpha.vercel.app/"><strong>View my portfolio ↗</strong></a></p>
 
 <!-- ===== Live badges ===== -->
