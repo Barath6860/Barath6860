@@ -57,11 +57,7 @@
 
 ## 🚀 Projects
 
-<table>
-<tr>
-<td colspan="3" valign="top">
-
-### 🛡️ EventGuard
+### <a name="-eventguard"></a><img src="https://raw.githubusercontent.com/Barath6860/Barath6860/39d1854b847c6ccba3a8c4d06341b5bb4cf65506/project-eventguard.svg" width="100%" alt="🛡️ EventGuard"/>
 
 **Fault-tolerant webhook orchestration with transactional idempotency**
 
@@ -71,14 +67,12 @@
 
 <p><img src="https://raw.githubusercontent.com/Barath6860/Barath6860/41bdfe21f69499179977a6647ec09c94019e4e95/assets/eventguard-workflow.gif" width="100%" alt="Animated EventGuard workflow showing authenticated ingress, durable queuing, lease-based dispatch, idempotent commits, fault recovery, and anomaly scoring."></p>
 
-`FastAPI` · `PostgreSQL` · `React` · `scikit-learn` · `Docker` &nbsp; | &nbsp; [Source and architecture ↗](https://github.com/Barath6860/EventGuard) · [Open animation ↗](https://raw.githubusercontent.com/Barath6860/Barath6860/41bdfe21f69499179977a6647ec09c94019e4e95/assets/eventguard-workflow.gif) · [Live Demo ↗](https://p01--eventguard-web--yj6px6vgv576.code.run/)
+`FastAPI` · `PostgreSQL` · `React` · `scikit-learn` · `Docker`
 
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
+[Source and architecture ↗](https://github.com/Barath6860/EventGuard) · [Open animation ↗](https://raw.githubusercontent.com/Barath6860/Barath6860/41bdfe21f69499179977a6647ec09c94019e4e95/assets/eventguard-workflow.gif) · [Live Demo ↗](https://p01--eventguard-web--yj6px6vgv576.code.run/)
 
-### 🌐 DocTranslate Enterprise
+### <a name="-doctranslate-enterprise"></a><img src="https://raw.githubusercontent.com/Barath6860/Barath6860/39d1854b847c6ccba3a8c4d06341b5bb4cf65506/project-doctranslate.svg" width="100%" alt="🌐 DocTranslate Enterprise"/>
+
 **Privacy-aware document translation**
 
 A web app to translate documents in many formats while hiding private data automatically.
@@ -88,14 +82,14 @@ A web app to translate documents in many formats while hiding private data autom
 - 📚 Custom glossaries
 - 🔄 Translation workflow management
 
-`Python` `Flask` `Web App` &nbsp; | &nbsp; [Source code ↗](https://github.com/Barath6860/DocTranslator) · [Live Demo ↗](https://doctranslator-production-3636f4b9.up.railway.app/)
+`Python` `Flask` `Web App`
+
+[Source code ↗](https://github.com/Barath6860/DocTranslator) · [Live Demo ↗](https://doctranslator-production-3636f4b9.up.railway.app/)
 
 <img src="https://img.shields.io/badge/Built%20during-Internship-2563eb?style=flat-square"/>
 
-</td>
-<td width="33%" valign="top">
+### <a name="-lifeledger"></a><img src="https://raw.githubusercontent.com/Barath6860/Barath6860/39d1854b847c6ccba3a8c4d06341b5bb4cf65506/project-lifeledger.svg" width="100%" alt="📒 LifeLedger"/>
 
-### 📒 LifeLedger
 **Personal life & goal management**
 
 A personal dashboard to organise goals, track tasks, and manage everyday activities in one place.
@@ -106,10 +100,8 @@ A personal dashboard to organise goals, track tasks, and manage everyday activit
 
 `HTML` `CSS` `JavaScript`
 
-</td>
-<td width="33%" valign="top">
+### <a name="-spare-parts-demand-forecasting"></a><img src="https://raw.githubusercontent.com/Barath6860/Barath6860/39d1854b847c6ccba3a8c4d06341b5bb4cf65506/project-forecast.svg" width="100%" alt="📦 Spare Parts Demand Forecasting"/>
 
-### 📦 Spare Parts Demand Forecasting
 **Predicting what parts will be needed, and when**
 
 Forecasts future spare-parts demand from past data using a **SARIMA** time-series model.
@@ -121,10 +113,6 @@ Forecasts future spare-parts demand from past data using a **SARIMA** time-serie
 `Python` `Pandas` `SARIMA`
 
 <img src="https://img.shields.io/badge/Hackathon-Project-f59e0b?style=flat-square"/>
-
-</td>
-</tr>
-</table>
 
 ---
 
