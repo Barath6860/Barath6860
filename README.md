@@ -1,6 +1,6 @@
 <!-- ===== Animated monochrome particle creation banner ===== -->
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Barath6860/Barath6860/dd0df4049cef6dc84781894321aad275be063acc/particle-creation-banner.svg" width="100%" alt="Barath Raj S P — monochrome animated particle creation"/>
+  <img src="https://raw.githubusercontent.com/Barath6860/Barath6860/79d54b6d9a6228de081b9598462287be69b63cac/particle-creation-banner.svg" width="100%" alt="Barath Raj S P — monochrome animated particle creation"/>
 </p>
 
 <!-- ===== Profile introduction ===== -->
