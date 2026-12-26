@@ -55,7 +55,7 @@
 ## 🛠️ Tech Arsenal
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Barath6860/Barath6860/1f1153d94e8678f3cf8dcc1a2deb634b96c7db63/tech-constellation.svg" width="100%" alt="Animated technology constellation. Programming languages: Python, Java, C, JavaScript. Web development: HTML, CSS, Flask. Data science and AI: NumPy, Pandas, scikit-learn, Streamlit. Developer tools: Git, GitHub, VS Code."/>
+  <img src="https://raw.githubusercontent.com/Barath6860/Barath6860/f39590c09ce1b84dcef1c02cf530226b63c0cca2/tech-arsenal-grid.svg" width="100%" alt="Languages: Python, Java, JavaScript, C, SQL. Software Engineering: Automated testing, Debugging, Agile SDLC. Web Development: Node.js, Express.js, Spring Boot, FastAPI, Flask, REST APIs, HTML, CSS, Tailwind CSS. Databases &amp; Tools: PostgreSQL, MySQL, MongoDB, SQLAlchemy, Docker, Git, GitHub, pytest, Semgrep, VS Code. Data &amp; Machine Learning: Pandas, NumPy, scikit-learn, spaCy, Streamlit. CS Fundamentals: DSA, OOP, DBMS, OS, Computer Networks."/>
 </p>
 
 ---
