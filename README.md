@@ -3,29 +3,18 @@
   <img src="https://raw.githubusercontent.com/Barath6860/Barath6860/e6b2c11d764e4d8a2f29323ab804d9a735b17e0f/header.svg" width="100%" alt="Barath Raj S P"/>
 </p>
 
-<!-- ===== Typing animation ===== -->
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=24&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=820&height=50&lines=Hi+there%2C+I'm+Barath+%F0%9F%91%8B;Building+Projects+That+Solve+Real+Problems;Exploring+AI+%26+Intelligent+Systems;Improving+DSA+%26+Problem+Solving" alt="Typing SVG" />
-</p>
-
-<!-- ===== Portfolio button ===== -->
+<!-- ===== Animated introduction and portfolio ===== -->
 <p align="center">
   <a href="https://barath-portfolio-alpha.vercel.app/">
-    <img src="https://raw.githubusercontent.com/Barath6860/Barath6860/main/portfolio.svg" width="460" alt="View my portfolio — barath-portfolio-alpha.vercel.app"/>
+    <img src="https://raw.githubusercontent.com/Barath6860/Barath6860/499dd9e5bb37e0212a69fcb660cd641e5d7735d3/portfolio.svg" width="100%" alt="Hi, I’m Barath. Building projects that solve real problems; exploring AI and intelligent systems; improving DSA and problem solving. Focus: Software Development. Interests: AI and Data Science. Mindset: Learn, Build, Improve. View my portfolio."/>
   </a>
 </p>
 
 <!-- ===== Live badges ===== -->
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Barath6860&label=PROFILE%20VIEWS&color=0891b2&style=for-the-badge" alt="Profile views"/>
-  <a href="https://github.com/Barath6860?tab=followers"><img src="https://img.shields.io/github/followers/Barath6860?label=FOLLOWERS&style=for-the-badge&color=2563eb&labelColor=1f2937" alt="Followers"/></a>
-  <a href="https://github.com/Barath6860?tab=repositories"><img src="https://img.shields.io/github/stars/Barath6860?affiliations=OWNER&label=STARS&style=for-the-badge&color=f59e0b&labelColor=1f2937" alt="Stars"/></a>
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Focus-Software%20Development-0891B2?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Interests-AI%20%26%20Data%20Science-2563EB?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Mindset-Learn%20%7C%20Build%20%7C%20Improve-16A34A?style=for-the-badge" />
+  <img src="https://komarev.com/ghpvc/?username=Barath6860&label=PROFILE%20VIEWS&color=1d5380&style=flat-square" alt="Profile views"/>
+  <a href="https://github.com/Barath6860?tab=followers"><img src="https://img.shields.io/github/followers/Barath6860?label=FOLLOWERS&style=flat-square&color=1d5380&labelColor=1f2937" alt="Followers"/></a>
+  <a href="https://github.com/Barath6860?tab=repositories"><img src="https://img.shields.io/github/stars/Barath6860?affiliations=OWNER&label=STARS&style=flat-square&color=1d5380&labelColor=1f2937" alt="Stars"/></a>
 </p>
 
 <!-- ===== Quick navigation ===== -->
