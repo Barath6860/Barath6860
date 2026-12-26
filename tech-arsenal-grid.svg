@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="484" viewBox="0 0 1200 484" role="img" aria-label="Languages: Python, Java, JavaScript, C, SQL. Software Engineering: Automated testing, Debugging, Agile SDLC. Web Development: Node.js, Express.js, Spring Boot, FastAPI, Flask, REST APIs, HTML, CSS, Tailwind CSS. Databases &amp; Tools: PostgreSQL, MySQL, MongoDB, SQLAlchemy, Docker, Git, GitHub, pytest, Semgrep, VS Code. Data &amp; Machine Learning: Pandas, NumPy, scikit-learn, spaCy, Streamlit. CS Fundamentals: DSA, OOP, DBMS, OS, Computer Networks.">
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#080f1a"/><stop offset="1" stop-color="#122235"/></linearGradient><pattern id="grid" width="15" height="15" patternUnits="userSpaceOnUse"><circle cx="7" cy="7" r="1" fill="#7cb4ec" opacity=".18"/></pattern></defs>
+<style>text{font-family:'Segoe UI',Arial,sans-serif;fill:#dbe7f5;font-size:22px}.h{font-size:25px;font-weight:700;fill:#f4f8ff}@media(prefers-reduced-motion:reduce){.pulse{display:none}}</style>
+<rect x="1" y="1" width="1198" height="482" rx="22" fill="url(#bg)" stroke="#31465d" stroke-width="2"/><rect width="1200" height="484" rx="22" fill="url(#grid)"/><path d="M600 85V399" stroke="#456683" stroke-width="2"/>
+<g transform="translate(20 20)" color="#62d5ff">
+<path d="M580 63H558" stroke="currentColor"/><circle cx="580" cy="63" r="4" fill="currentColor"/>
+<rect width="558" height="126" rx="16" fill="#101d2d" stroke="currentColor" stroke-opacity=".35"/>
+<path d="M24 1h90" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+<path transform="translate(22 23)" d="M9 6 2 13l7 7m9-14 7 7-7 7M16 2l-5 22" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text class="h" x="62" y="45">Languages</text>
+<path d="M22 64H536" stroke="currentColor" opacity=".18"/><g class="pulse"><animateMotion dur="4s" repeatCount="indefinite" path="M22 64H536" begin="-0s"/><circle r="7" fill="currentColor" opacity=".16"/><circle r="2.8" fill="currentColor"/></g>
+<text x="22" y="102">Python · Java · JavaScript · C · SQL</text></g>
+<g transform="translate(622 20)" color="#b89aff">
+<path d="M-22 63H0" stroke="currentColor"/><circle cx="-22" cy="63" r="4" fill="currentColor"/>
+<rect width="558" height="126" rx="16" fill="#101d2d" stroke="currentColor" stroke-opacity=".35"/>
+<path d="M24 1h90" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+<path transform="translate(22 23)" d="M2 13h5l4-10 5 20 4-10h6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text class="h" x="62" y="45">Software Engineering</text>
+<path d="M22 64H536" stroke="currentColor" opacity=".18"/><g class="pulse"><animateMotion dur="4.35s" repeatCount="indefinite" path="M22 64H536" begin="-0.8s"/><circle r="7" fill="currentColor" opacity=".16"/><circle r="2.8" fill="currentColor"/></g>
+<text x="22" y="102">Automated testing · Debugging · Agile SDLC</text></g>
+<g transform="translate(20 166)" color="#92acff">
+<path d="M580 76H558" stroke="currentColor"/><circle cx="580" cy="76" r="4" fill="currentColor"/>
+<rect width="558" height="152" rx="16" fill="#101d2d" stroke="currentColor" stroke-opacity=".35"/>
+<path d="M24 1h90" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+<path transform="translate(22 23)" d="M2 4h23v19H2zM2 10h23M6 7h1m3 0h1" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text class="h" x="62" y="45">Web Development</text>
+<path d="M22 64H536" stroke="currentColor" opacity=".18"/><g class="pulse"><animateMotion dur="4.7s" repeatCount="indefinite" path="M22 64H536" begin="-1.6s"/><circle r="7" fill="currentColor" opacity=".16"/><circle r="2.8" fill="currentColor"/></g>
+<text x="22" y="98">Node.js · Express.js · Spring Boot · FastAPI</text>
+<text x="22" y="130">Flask · REST APIs · HTML · CSS · Tailwind CSS</text></g>
+<g transform="translate(622 166)" color="#ffbe78">
+<path d="M-22 76H0" stroke="currentColor"/><circle cx="-22" cy="76" r="4" fill="currentColor"/>
+<rect width="558" height="152" rx="16" fill="#101d2d" stroke="currentColor" stroke-opacity=".35"/>
+<path d="M24 1h90" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+<path transform="translate(22 23)" d="M3 6a10 4 0 1 0 20 0a10 4 0 1 0-20 0v14a10 4 0 0 0 20 0V6M3 13a10 4 0 0 0 20 0" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text class="h" x="62" y="45">Databases &amp; Tools</text>
+<path d="M22 64H536" stroke="currentColor" opacity=".18"/><g class="pulse"><animateMotion dur="5.05s" repeatCount="indefinite" path="M22 64H536" begin="-2.4000000000000004s"/><circle r="7" fill="currentColor" opacity=".16"/><circle r="2.8" fill="currentColor"/></g>
+<text x="22" y="98">PostgreSQL · MySQL · MongoDB · SQLAlchemy</text>
+<text x="22" y="130">Docker · Git · GitHub · pytest · Semgrep · VS Code</text></g>
+<g transform="translate(20 338)" color="#50e2c3">
+<path d="M580 63H558" stroke="currentColor"/><circle cx="580" cy="63" r="4" fill="currentColor"/>
+<rect width="558" height="126" rx="16" fill="#101d2d" stroke="currentColor" stroke-opacity=".35"/>
+<path d="M24 1h90" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+<path transform="translate(22 23)" d="M3 22V12m7 10V4m7 18v-7m7 7V8" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text class="h" x="62" y="45">Data &amp; Machine Learning</text>
+<path d="M22 64H536" stroke="currentColor" opacity=".18"/><g class="pulse"><animateMotion dur="5.4s" repeatCount="indefinite" path="M22 64H536" begin="-3.2s"/><circle r="7" fill="currentColor" opacity=".16"/><circle r="2.8" fill="currentColor"/></g>
+<text x="22" y="102">Pandas · NumPy · scikit-learn · spaCy · Streamlit</text></g>
+<g transform="translate(622 338)" color="#ed99ca">
+<path d="M-22 63H0" stroke="currentColor"/><circle cx="-22" cy="63" r="4" fill="currentColor"/>
+<rect width="558" height="126" rx="16" fill="#101d2d" stroke="currentColor" stroke-opacity=".35"/>
+<path d="M24 1h90" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+<path transform="translate(22 23)" d="M5 5h17v17H5zM10 10h7v7h-7zM10 1v4m7-4v4m-7 17v4m7-4v4M1 10h4m-4 7h4m17-7h4m-4 7h4" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text class="h" x="62" y="45">CS Fundamentals</text>
+<path d="M22 64H536" stroke="currentColor" opacity=".18"/><g class="pulse"><animateMotion dur="5.75s" repeatCount="indefinite" path="M22 64H536" begin="-4s"/><circle r="7" fill="currentColor" opacity=".16"/><circle r="2.8" fill="currentColor"/></g>
+<text x="22" y="102">DSA · OOP · DBMS · OS · Computer Networks</text></g>
+</svg>
