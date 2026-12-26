@@ -208,5 +208,5 @@ Forecasts future spare-parts demand from past data using a **SARIMA** time-serie
 <h3 align="center">⭐ If you find something interesting here, feel free to explore my repositories!</h3>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Barath6860/Barath6860/main/footer.svg" width="100%" alt=""/>
+  <img src="https://raw.githubusercontent.com/Barath6860/Barath6860/f416068545cf64296564277a6ee5045359563b13/footer.svg" width="100%" alt=""/>
 </p>
