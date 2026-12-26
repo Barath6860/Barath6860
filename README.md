@@ -3,12 +3,12 @@
   <img src="https://raw.githubusercontent.com/Barath6860/Barath6860/dd0df4049cef6dc84781894321aad275be063acc/particle-creation-banner.svg" width="100%" alt="Barath Raj S P — monochrome animated particle creation"/>
 </p>
 
-<!-- ===== Animated introduction and portfolio ===== -->
-<p align="center">
-  <a href="https://barath-portfolio-alpha.vercel.app/">
-    <img src="https://raw.githubusercontent.com/Barath6860/Barath6860/499dd9e5bb37e0212a69fcb660cd641e5d7735d3/portfolio.svg" width="100%" alt="Hi, I’m Barath. Building projects that solve real problems; exploring AI and intelligent systems; improving DSA and problem solving. Focus: Software Development. Interests: AI and Data Science. Mindset: Learn, Build, Improve. View my portfolio."/>
-  </a>
-</p>
+<!-- ===== Profile introduction ===== -->
+<h1 align="center">Barath Raj S P</h1>
+<p align="center"><strong>Computer Science Engineering Student</strong></p>
+<p align="center"><i>“Build with curiosity. Engineer for impact.”</i></p>
+<p align="center">Software Development · AI &amp; Data Science · DSA</p>
+<p align="center"><a href="https://barath-portfolio-alpha.vercel.app/"><strong>View my portfolio ↗</strong></a></p>
 
 <!-- ===== Live badges ===== -->
 <p align="center">
@@ -139,36 +139,33 @@ Forecasts future spare-parts demand from past data using a **SARIMA** time-serie
 
 ## 📈 GitHub Dashboard
 
-<!-- github-stats.svg is rebuilt every 12 hours by .github/workflows/snake.yml -->
+<!-- Verified activity snapshot, 26 Dec 2026 -->
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Barath6860/Barath6860/output/github-stats.svg" width="100%" alt="GitHub activity stats for Barath6860"/>
+  <a href="https://github.com/Barath6860#js-contribution-activity"><img src="https://raw.githubusercontent.com/Barath6860/Barath6860/6c15f6146601b1754f3fffa9bb17c5aaa9f2277b/activity-telemetry.svg" width="100%" alt="GitHub activity snapshot, Dec 26 2026: 119 contributions, 33 active days, best week 29 contributions; annual heatmap and last 12 weeks."/></a>
 </p>
 
-<!-- Snake animation (made by .github/workflows/snake.yml) -->
+<details>
+<summary><b>Live contribution snake</b> · refreshed by GitHub Actions</summary>
+<br>
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Barath6860/Barath6860/output/github-snake-dark.svg" />
     <img alt="Snake eating my contributions" src="https://raw.githubusercontent.com/Barath6860/Barath6860/output/github-snake.svg" />
   </picture>
 </p>
+</details>
 
 ---
 
 ## 🤝 Let's Connect
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/barathraj-sp-b629b4331">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://github.com/Barath6860">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-  <a href="mailto:spbarathraj@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://barath-portfolio-alpha.vercel.app/">
-    <img src="https://img.shields.io/badge/Portfolio-0891B2?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
-  </a>
+  <a href="https://www.linkedin.com/in/barathraj-sp-b629b4331"><img src="https://raw.githubusercontent.com/Barath6860/Barath6860/6c15f6146601b1754f3fffa9bb17c5aaa9f2277b/connect-linkedin-signal.svg" width="48%" alt="LinkedIn — professional network"/></a>
+  <a href="https://github.com/Barath6860"><img src="https://raw.githubusercontent.com/Barath6860/Barath6860/6c15f6146601b1754f3fffa9bb17c5aaa9f2277b/connect-github-signal.svg" width="48%" alt="GitHub — explore my repositories"/></a>
+</p>
+<p align="center">
+  <a href="mailto:spbarathraj@gmail.com"><img src="https://raw.githubusercontent.com/Barath6860/Barath6860/6c15f6146601b1754f3fffa9bb17c5aaa9f2277b/connect-email-signal.svg" width="48%" alt="Email — send me a message"/></a>
+  <a href="https://barath-portfolio-alpha.vercel.app/"><img src="https://raw.githubusercontent.com/Barath6860/Barath6860/6c15f6146601b1754f3fffa9bb17c5aaa9f2277b/connect-portfolio-signal.svg" width="48%" alt="Portfolio — discover my work"/></a>
 </p>
 
 <p align="center">
