@@ -32,7 +32,7 @@
 ## 👨‍💻 About Me
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Barath6860/Barath6860/main/about.svg" width="100%" alt="Hi, I'm Barath Raj S P. I turn ideas into practical, real-world products. Role: Computer Science Engineering Student. College: Rajalakshmi Engineering College. Location: Chennai. Interests: Software Development, AI & Intelligent Systems, Data Science & Forecasting. Learning: DSA, Full-Stack Web Development, Agentic AI."/>
+  <img src="https://raw.githubusercontent.com/Barath6860/Barath6860/6cb1eab507b9f16575ba0f09b8dd1a8519bddc24/about-particles.svg" width="100%" alt="Hi, I'm Barath Raj S P. I turn ideas into practical, real-world products. Role: Computer Science Engineering Student. College: Rajalakshmi Engineering College. Location: Chennai. Interests: Software Development, AI & Intelligent Systems, Data Science & Forecasting. Learning: DSA, Full-Stack Web Development, Agentic AI."/>
 </p>
 
 <details>
@@ -51,26 +51,7 @@
 ## 🛠️ Tech Arsenal
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=20&duration=1500&pause=99999&color=38BDF8&center=true&vCenter=true&repeat=false&width=420&height=36&lines=Programming+Languages" alt="Programming Languages"/><br>
-  <img src="https://skillicons.dev/icons?i=python,java,c,js" alt="Python, Java, C, JavaScript" />
-</p>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=20&duration=1500&pause=99999&color=38BDF8&center=true&vCenter=true&repeat=false&width=420&height=36&lines=Web+Development" alt="Web Development"/><br>
-  <img src="https://skillicons.dev/icons?i=html,css,flask" alt="HTML, CSS, Flask" />
-</p>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=20&duration=1500&pause=99999&color=38BDF8&center=true&vCenter=true&repeat=false&width=420&height=36&lines=Data+Science+%26+AI" alt="Data Science and AI"/><br>
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
-  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
-  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit" />
-</p>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=20&duration=1500&pause=99999&color=38BDF8&center=true&vCenter=true&repeat=false&width=420&height=36&lines=Developer+Tools" alt="Developer Tools"/><br>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode" alt="Git, GitHub, VS Code" />
+  <img src="https://raw.githubusercontent.com/Barath6860/Barath6860/1f1153d94e8678f3cf8dcc1a2deb634b96c7db63/tech-constellation.svg" width="100%" alt="Animated technology constellation. Programming languages: Python, Java, C, JavaScript. Web development: HTML, CSS, Flask. Data science and AI: NumPy, Pandas, scikit-learn, Streamlit. Developer tools: Git, GitHub, VS Code."/>
 </p>
 
 ---
