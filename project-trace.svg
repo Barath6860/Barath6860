@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="10" viewBox="0 0 220 10">
+<defs><linearGradient id="g"><stop stop-color="#239ddb"/><stop offset=".55" stop-color="#32d8c2"/><stop offset="1" stop-color="#928aff" stop-opacity=".25"/></linearGradient><path id="wire" d="M4 7H53L58 2H81L86 7H214"/></defs>
+<style>@media(prefers-reduced-motion:reduce){.pulse{display:none}}</style>
+<use href="#wire" fill="none" stroke="url(#g)" stroke-width="1.5"/><circle cx="4" cy="7" r="2.6" fill="#31b4ee"/><circle cx="215" cy="7" r="2" fill="#928aff"/>
+<g class="pulse"><animateMotion dur="3.8s" repeatCount="indefinite" path="M4 7H53L58 2H81L86 7H214"/><circle r="5" fill="#35cfff" opacity=".25"/><circle r="2.2" fill="#55edff"/><circle r="1" fill="white"/></g></svg>
