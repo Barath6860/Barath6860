@@ -1,6 +1,6 @@
 <!-- ===== Animated header (header.svg is stored in this repo) ===== -->
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Barath6860/Barath6860/main/header.svg" width="100%" alt="Barath Raj S P"/>
+  <img src="https://raw.githubusercontent.com/Barath6860/Barath6860/e6b2c11d764e4d8a2f29323ab804d9a735b17e0f/header.svg" width="100%" alt="Barath Raj S P"/>
 </p>
 
 <!-- ===== Typing animation ===== -->
